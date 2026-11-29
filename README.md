@@ -1,4 +1,3 @@
-# Spectral Methods, SVD and PageRank Applied to the U.S. Airport Network
 
 Supplementary material for the undergraduate thesis in Applied Mathematics by Carlos Metta, presented in June 2026 and awarded Mención Especial (honors). Advisor: Dr. Simón Lunagómez Coria.
 
